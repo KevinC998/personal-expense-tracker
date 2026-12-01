@@ -9,3 +9,6 @@ amount,category,date,description
 40.0,Shopping,2026-12-01,Clothes
 25.5,Food,2026-12-01,Lunch
 20.0,Food,2026-12-01,Pie
+35.0,Transportation,2026-12-01,Gas
+12.5,Food,2026-12-01,Coffee
+100.0,Food,2026-12-01,Pizza
