@@ -29,7 +29,7 @@ Technologies and Concepts
 - API requests and JSON
 - Automated testing with pytest
 
-## Installation
+Installation
 
 1. Make sure Python is installed.
 2. Install the required packages:
@@ -38,7 +38,7 @@ Technologies and Concepts
 python -m pip install requests pytest
 
 
-## Running the Application
+Running the Application
 
 Run the following command in the project directory:
 
